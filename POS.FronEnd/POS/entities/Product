@@ -1,0 +1,60 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Product name"
+    },
+    "description": {
+      "type": "string",
+      "description": "Product description"
+    },
+    "price": {
+      "type": "number",
+      "description": "Price in ZAR"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "electronics",
+        "fashion",
+        "home",
+        "beauty",
+        "sports",
+        "toys",
+        "books",
+        "grocery"
+      ],
+      "description": "Product category"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Product image URL"
+    },
+    "stock": {
+      "type": "number",
+      "default": 0,
+      "description": "Available stock quantity"
+    },
+    "standardUser_id": {
+      "type": "string",
+      "description": "ID of the standardUser who listed this product"
+    },
+    "standardUser_name": {
+      "type": "string",
+      "description": "Name of the standardUser"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Whether the product is listed"
+    }
+  },
+  "required": [
+    "title",
+    "price",
+    "category",
+    "standardUser_id"
+  ]
+}

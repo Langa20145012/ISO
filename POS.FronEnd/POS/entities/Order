@@ -1,0 +1,72 @@
+{
+  "name": "Order",
+  "type": "object",
+  "properties": {
+    "buyer_id": {
+      "type": "string",
+      "description": "ID of the buyer"
+    },
+    "buyer_name": {
+      "type": "string",
+      "description": "Name of the buyer"
+    },
+    "buyer_email": {
+      "type": "string",
+      "description": "Email of the buyer"
+    },
+    "standardUser_id": {
+      "type": "string",
+      "description": "ID of the standardUser"
+    },
+    "items": {
+      "type": "array",
+      "description": "Order line items",
+      "items": {
+        "type": "object",
+        "properties": {
+          "product_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "price": {
+            "type": "number"
+          },
+          "quantity": {
+            "type": "number"
+          },
+          "image_url": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "total": {
+      "type": "number",
+      "description": "Order total in ZAR"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "shipped",
+        "delivered",
+        "cancelled"
+      ],
+      "default": "pending",
+      "description": "Order status"
+    },
+    "shipping_address": {
+      "type": "string",
+      "description": "Delivery address"
+    }
+  },
+  "required": [
+    "buyer_id",
+    "standardUser_id",
+    "items",
+    "total",
+    "status"
+  ]
+}

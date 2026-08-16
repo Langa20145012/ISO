@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Manrope:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 140 20% 99%;
+    --foreground: 150 30% 8%;
+    --card: 0 0% 100%;
+    --card-foreground: 150 30% 8%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 30% 8%;
+    --primary: 160 60% 28%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 140 15% 95%;
+    --secondary-foreground: 150 30% 15%;
+    --muted: 140 10% 95%;
+    --muted-foreground: 150 10% 45%;
+    --accent: 42 85% 55%;
+    --accent-foreground: 42 90% 15%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 140 15% 90%;
+    --input: 140 15% 88%;
+    --ring: 160 60% 28%;
+    --chart-1: 160 60% 28%;
+    --chart-2: 42 85% 55%;
+    --chart-3: 160 40% 45%;
+    --chart-4: 42 60% 65%;
+    --chart-5: 160 25% 60%;
+    --radius: 0.75rem;
+    --font-heading: 'Sora', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Sora', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 160 60% 28%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 140 15% 95%;
+    --sidebar-accent-foreground: 150 30% 15%;
+    --sidebar-border: 140 15% 90%;
+    --sidebar-ring: 160 60% 28%;
+  }
+
+  .dark {
+    --background: 150 20% 5%;
+    --foreground: 140 10% 95%;
+    --card: 150 20% 7%;
+    --card-foreground: 140 10% 95%;
+    --popover: 150 20% 7%;
+    --popover-foreground: 140 10% 95%;
+    --primary: 160 55% 40%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 15% 12%;
+    --secondary-foreground: 140 10% 90%;
+    --muted: 150 15% 12%;
+    --muted-foreground: 140 10% 55%;
+    --accent: 42 80% 50%;
+    --accent-foreground: 42 90% 95%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 150 15% 15%;
+    --input: 150 15% 15%;
+    --ring: 160 55% 40%;
+    --chart-1: 160 55% 40%;
+    --chart-2: 42 80% 50%;
+    --chart-3: 160 35% 50%;
+    --chart-4: 42 55% 60%;
+    --chart-5: 160 20% 55%;
+    --sidebar-background: 150 20% 7%;
+    --sidebar-foreground: 140 10% 90%;
+    --sidebar-primary: 160 55% 40%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 150 15% 12%;
+    --sidebar-accent-foreground: 140 10% 90%;
+    --sidebar-border: 150 15% 15%;
+    --sidebar-ring: 160 55% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

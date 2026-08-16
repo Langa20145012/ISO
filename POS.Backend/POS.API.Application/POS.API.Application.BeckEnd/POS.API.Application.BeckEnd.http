@@ -1,0 +1,6 @@
+@POS.API.Application.BeckEnd_HostAddress = http://localhost:5263
+
+GET {{POS.API.Application.BeckEnd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
